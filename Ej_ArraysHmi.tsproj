@@ -1,8 +1,13 @@
 <?xml version="1.0"?>
 <TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.24">
-	<Project ProjectGUID="{9AC79981-562E-4FEE-988E-C4175CAFE4C8}" TargetNetId="41.53.104.43.1.1" Target64Bit="true" ShowHideConfigurations="#x6">
+	<Project ProjectGUID="{9AC79981-562E-4FEE-988E-C4175CAFE4C8}" TargetNetId="10.55.2.43.1.1" Target64Bit="true" ShowHideConfigurations="#x6">
 		<System>
 			<Settings MaxCpus="2"/>
+			<Licenses>
+				<Target>
+					<ManualSelect>{796D380F-D49E-4C0C-A05F-500052FAC883}</ManualSelect>
+				</Target>
+			</Licenses>
 			<Tasks>
 				<Task Id="3" Priority="20" CycleTime="100000" AmsPort="350" AdtTasks="true">
 					<Name>PlcTask</Name>
@@ -11,7 +16,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{7C87528F-E507-4F15-8C1F-8D0C6C5E9AD5}" Name="plc" PrjFilePath="plc\plc.plcproj" TmcFilePath="plc\plc.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{85781E6B-E154-E6B1-E105-8FDDD37CC34F}" TmcPath="plc\plc.tmc">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{31190E8C-A1D9-94A3-3FE6-41D429F02F3F}" TmcPath="plc\plc.tmc">
 					<Name>plc Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>

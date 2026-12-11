@@ -22,7 +22,7 @@
     "RUNTIMES": {
         "PLC1": {
             "ENABLED": true,
-            "NETID": "41.53.104.43.1.1",
+            "NETID": "10.55.2.43.1.1",
             "PORT": 851,
             "READ_ONLY": false,
             "SYMBOLS": {},
